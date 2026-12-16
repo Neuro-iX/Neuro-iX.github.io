@@ -36,6 +36,24 @@ Medical Imaging, Neuroimaging, Neuroinformatics, Anatomical and Diffusion MRI
 
 ----
 
+[**Research Associate**]{.text-style-1}
+
+![](../images/people_faces/AN_round.jpg){width=200}
+
+[Alaa Nfissi](https://www.alaanfissi.com/){target="_blank"} 
+
+[{{< bi envelope size=1em color=cornflowerblue label="Thumbs up" >}}](mailto:alaa.nfissi@etsmtl.ca){target="_blank"}
+[{{< ai orcid size=1em color=cornflowerblue label="Thumbs up" >}}](https://orcid.org/0000-0003-2828-8010){target="_blank"}
+[{{< ai researchgate size=1em color=cornflowerblue label="Thumbs up" >}}](https://www.researchgate.net/profile/Alaa-Nfissi){target="_blank"} 
+[{{< bi github size=1em color=cornflowerblue label="Thumbs up" >}}](https://github.com/alaaNfissi){target="_blank"} 
+[{{< bi linkedin size=1em color=cornflowerblue label="Thumbs up" >}}](https://www.linkedin.com/in/alaa-nfissi/){target="_blank"} 
+
+Department of Software and IT Engineering, ETS, Montréal
+
+Artificial Intelligence, Deep Learning, Representation Learning, Multimodal Learning, Signal Processing, Computational Neuroimaging, Diffusion MRI
+
+----
+
 [**Research Assistants**]{.text-style-1}
 
 :::: {.columns}
@@ -49,8 +67,6 @@ Medical Imaging, Neuroimaging, Neuroinformatics, Anatomical and Diffusion MRI
 [{{< bi envelope size=1em color=cornflowerblue label="Thumbs up" >}}](mailto:benoit.verreman@etsmtl.ca){target="_blank"}
 [{{< bi github size=1em color=cornflowerblue label="Thumbs up" >}}](https://github.com/bverreman){target="_blank"} 
 [{{< bi linkedin size=1em color=cornflowerblue label="Thumbs up" >}}](https://www.linkedin.com/in/benoitverreman/){target="_blank"} 
-
-Research assistant
 
 Department of Software and IT Engineering, ETS, Montréal
 
@@ -71,8 +87,6 @@ Neuroimaging, Neuroinformatics, Anatomical and Diffusion MRI
 [{{< bi envelope size=1em color=cornflowerblue label="Thumbs up" >}}](mailto:ayoub.sassi@etsmtl.ca){target="_blank"}
 [{{< bi github size=1em color=cornflowerblue label="Thumbs up" >}}](https://github.com/Ayuobsassi){target="_blank"} 
 [{{< bi linkedin size=1em color=cornflowerblue label="Thumbs up" >}}](https://www.linkedin.com/in/ayoubsassi){target="_blank"} 
-
-Research assistant
 
 Department of Software and IT Engineering, ETS, Montréal
 
